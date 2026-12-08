@@ -1,5 +1,181 @@
 [
   {
+    "slug": "basic-unleavened-dough",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Базовое пресное тесто для вареников и домашней лапши",
+      "en": "Basic Unleavened Dough for Dumplings & Homemade Noodles"
+    },
+    "summary": {
+      "ru": "Крутое пресное тесто из пшеничной муки высшего сорта, воды и соли для вареников с растительными начинками и домашней лапши. Постепенное увлажнение, выдержка в закрытом пакете без воздуха и двухэтапный замес позволяют раскатывать пласт до 0,5–1 мм без разрывов.",
+      "en": "Stiff unleavened dough made from high-grade wheat flour, water, and salt for plant-filled dumplings and homemade noodles. Gradual hydration, air-sealed resting, and two-stage kneading allow rolling sheets down to 0.5–1 mm without tearing."
+    }
+  },
+  {
+    "slug": "homemade-noodles",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Домашняя лапша из пресного теста с естественной сушкой",
+      "en": "Homemade Air-Dried Unleavened Noodles"
+    },
+    "summary": {
+      "ru": "Тонкая домашняя лапша на основе крутого пресного теста с сушкой на пергаменте и хранением в бумажной таре. Прикатывание сухой муки скалкой с обеих сторон пласта предотвращает слипание слоёв при складывании и нарезке.",
+      "en": "Thin homemade noodles made from stiff unleavened dough, air-dried on parchment and stored in paper bags. Pressing dry flour into both sides of the rolled sheet prevents layers from sticking when folded and sliced."
+    }
+  },
+  {
+    "slug": "dandelion-leaf-pancakes",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Слоёные блины с листьями одуванчика, чесноком и кунжутным маслом",
+      "en": "Layered Flatbreads with Dandelion Leaves, Garlic & Sesame Oil"
+    },
+    "summary": {
+      "ru": "Слоёные жареные блины на бездрожжевом тесте с начинкой из ошпаренных листьев одуванчика, раздавленного чеснока и кунжутного масла. Винтообразное скручивание с выпуском воздуха и многократное складывание пласта формируют тонкие прослойки без разрывов при жарке.",
+      "en": "Layered pan-fried unleavened flatbreads filled with scalded dandelion leaves, crushed garlic, and toasted sesame oil. Spiral twisting to expel trapped air and repeated folding form thin layers without tearing during cooking."
+    }
+  },
+  {
+    "slug": "sunflower-peanut-honey-halva",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Домашняя халва из семечек подсолнечника и арахиса с мёдом",
+      "en": "Homemade Sunflower Seed & Peanut Halva with Honey"
+    },
+    "summary": {
+      "ru": "Плотная халва без сахарного сиропа на основе обжаренных семян подсолнечника и арахиса. Перемалывание до выделения природного масла и связывание мёдом позволяют сформировать массу без добавок.",
+      "en": "Dense halva made without sugar syrup from roasted sunflower seeds and peanuts. Grinding until natural oils release and binding with honey creates a sliceable texture without additives."
+    }
+  },
+  {
+    "slug": "rye-flour-cookies",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Заварное печенье из ржаной и пшеничной муки с овсяными хлопьями",
+      "en": "Scalded Rye & Wheat Flour Cookies with Rolled Oats"
+    },
+    "summary": {
+      "ru": "Рассыпчатое печенье на смеси ржаной и пшеничной муки по базовой рецептуре VitaFood LTD. Заваривание растительного масла кипятком делает ржаное тесто эластичным даже без ягодной начинки.",
+      "en": "Crisp cookies made from rye and wheat flour based on a VitaFood LTD package formula. Scalding vegetable oil with boiling water keeps the rye dough pliable even in a plain unfilled version."
+    }
+  },
+  {
+    "slug": "ingredient-coconut-oil",
+    "format": "html",
+    "tag": {
+      "ru": "Ингредиент",
+      "en": "Ingredient"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Кокосовое масло на кухне: точка плавления, выбор сорта и текстура блюд",
+      "en": "Coconut Oil in Cooking: Melting Point, Grade Selection & Dish Texture"
+    },
+    "summary": {
+      "ru": "Разница между рафинированным и Virgin маслом, физика плавления при 24 °C и почему 1 ч. л. кокосового масла при тушении придает постным блюдам и соевым кусочкам мягкую, обволакивающую текстуру.",
+      "en": "The difference between refined and Virgin grades, phase transition at 24 °C, and how 1 tsp of coconut oil gives lean plant proteins and braised dishes a rich, rounded texture."
+    }
+  },
+  {
+    "slug": "ingredient-tamarind",
+    "format": "html",
+    "tag": {
+      "ru": "Ингредиент",
+      "en": "Ingredient"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Тамаринд (Tamarindus indica): винная кислота, работа с брикетом и баланс вкуса",
+      "en": "Tamarind (Tamarindus indica): Tartaric Acid, Prepping Pulp Blocks & Flavor Balance"
+    },
+    "summary": {
+      "ru": "Сложный кисло-сладкий регулятор вкуса на основе винной кислоты и природных пектинов. Чем тамаринд лучше уксуса, как разводить прессованный брикет и где применять в соусах и тушении.",
+      "en": "A complex sweet-and-sour flavor regulator driven by tartaric acid and natural pectins. Why tamarind outperforms vinegar, how to prep compressed pulp blocks, and where to use it in sauces and braises."
+    }
+  },
+  {
+    "slug": "ingredient-bamboo-leaves",
+    "format": "html",
+    "tag": {
+      "ru": "Ингредиент",
+      "en": "Ingredient"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Листья бамбука (竹葉 / Sasa): кремний, варианты экстракции и настой для тушения",
+      "en": "Bamboo Leaves (竹葉 / Sasa): Silica, Extraction Options & Braising Infusion"
+    },
+    "summary": {
+      "ru": "Источник биодоступного кремния без кофеина и танинов. Варианты обработки сухих и вакуумных листьев (заваривание, томление и настаивание до 12 часов) для напитков, тушения и готовки на пару.",
+      "en": "A caffeine- and tannin-free source of bioavailable silica. Processing options for dried and vacuum-packed leaves (quick steeping, simmering, and 12-hour extraction) for beverages, braising, and steaming."
+    }
+  },
+  {
     "slug": "braised-soy-chunks-tomato-sesame",
     "format": "html",
     "tag": {

@@ -1,5 +1,49 @@
 [
   {
+    "slug": "ingredient-dates",
+    "format": "html",
+    "tag": {
+      "ru": "Ингредиент",
+      "en": "Ingredient"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Финики: критерии отбора, гигиеническая подготовка и работа с текстурой",
+      "en": "Dates: Market Selection, Hygienic Prep & Texture Control"
+    },
+    "summary": {
+      "ru": "Питательный плодовый сухофрукт, требующий внимательного отбора по текстуре, сроку годности и отсутствию признаков брожения. Предварительное отмачивание в прохладной воде в течение 2 часов и выдержка в крутом кипятке 1–2 минуты очищают поверхность и смягчают кожицу без разваривания мякоти.",
+      "en": "Nutrient-dense dried fruit requiring careful selection for texture, freshness, and absence of fermentation notes. Preliminary soaking in cool water for 2 hours followed by a 1–2 minute boiling water steep cleans the surface and softens the skin without turning the flesh mushy."
+    }
+  },
+  {
+    "slug": "ingredient-whole-dried-persimmon",
+    "format": "html",
+    "tag": {
+      "ru": "Ингредиент",
+      "en": "Ingredient"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Сушёная цельная хурма: гидратация, танины и текстура нуги",
+      "en": "Whole Dried Persimmon: Hydration Regimes, Tannins & Nougat Texture"
+    },
+    "summary": {
+      "ru": "Цельный вяленый плод без терпкости за счёт полимеризации танинов при сушке. Быстрое ошпаривание кипятком (5–7 минут) сохраняет плотную жевательную структуру, а 12-часовое замачивание в холодной воде с финальным ошпариванием делает мякоть мягкой и сочной, как нуга.",
+      "en": "Whole cured persimmon free of astringency due to tannin polymerization during drying. A quick 5–7 minute boiling water steep preserves a firm, chewy bite, while a 12-hour cold soak followed by scalding yields a soft, juicy, nougat-like texture."
+    }
+  },
+  {
     "slug": "dried-fruit-compote",
     "format": "html",
     "tag": {

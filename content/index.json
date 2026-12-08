@@ -1,5 +1,27 @@
 [
   {
+    "slug": "rye-kvass-starter",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Домашний ржаной квас на сухом квасе с выведением закваски",
+      "en": "Homemade Rye Kvass from Dry Kvass Mix with Starter Culturing"
+    },
+    "summary": {
+      "ru": "Ржаной квас двойного цикла брожения на основе сухого квасного концентрата, сахара и дрожжей с добавлением сухарей, гвоздики или изюма. Предварительное суточное выведение закваски позволяет провести основной цикл брожения с меньшим количеством сахара и без дрожжевого привкуса.",
+      "en": "Two-cycle fermented rye kvass made from dry kvass mix, sugar, and yeast with optional rye crusts, cloves, or raisins. Culturing an active starter over the first 24 hours allows fermenting the main batch with reduced sugar and a clean flavor profile."
+    }
+  },
+  {
     "slug": "fried-rice-black-bean-sauce",
     "format": "html",
     "tag": {

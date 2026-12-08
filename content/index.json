@@ -1,5 +1,27 @@
 [
   {
+    "slug": "braised-soy-chunks-tomato-sesame",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Тушеные соевые кусочки в томатно-кунжутном соусе",
+      "en": "Braised Soy Chunks in Tomato-Sesame Sauce"
+    },
+    "summary": {
+      "ru": "Плотные соевые кусочки, тушенные с пассерованной томатной пастой, овощами, кокосовым и кунжутным маслом. Промывка после 10-минутного замачивания убирает соевый привкус, а остывание в соусе делает текстуру упругой.",
+      "en": "Chewy soy chunks braised with caramelized tomato paste, vegetables, coconut oil, and toasted sesame oil. Rinsing after a 10-minute soak removes the raw soy aftertaste, while cooling in the sauce firms up the texture."
+    }
+  },
+  {
     "slug": "wakame-carrot-chuka-salad",
     "format": "html",
     "tag": {

@@ -1,5 +1,27 @@
 [
   {
+    "slug": "dried-fruit-compote",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Компот из сухофруктов с предварительной содовой обработкой",
+      "en": "Dried Fruit Compote with Preliminary Baking Soda Wash"
+    },
+    "summary": {
+      "ru": "Густой, насыщенный, сладкий и питательный напиток из смеси сухофруктов с 20-минутной варкой и 12-часовым настаиванием под крышкой. Предварительное замачивание плодов в растворе пищевой соды с повторной промывкой удаляет поверхностные масла и восковой налёт, обеспечивая прозрачность отвара без плёнки.",
+      "en": "Full-bodied, rich, sweet, and nourishing dried fruit drink prepared with a 20-minute simmer and a 12-hour covered steep. Pre-soaking the fruit in a baking soda solution followed by thorough rinsing removes surface oils and wax coatings, keeping the finished drink clear and free of surface film."
+    }
+  },
+  {
     "slug": "rye-kvass-starter",
     "format": "html",
     "tag": {

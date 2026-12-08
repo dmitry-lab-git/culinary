@@ -1,5 +1,27 @@
 [
   {
+    "slug": "fried-rice-black-bean-sauce",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Жареный рассыпчатый рис с овощами и соусом из чёрных бобов Lao Gan Ma",
+      "en": "Fluffy Pan-Fried Rice with Vegetables & Lao Gan Ma Black Bean Sauce"
+    },
+    "summary": {
+      "ru": "Лёгкий рассыпчатый рис с обжаренным луком, сухой тёртой морковью, укропом и ферментированным соусом из чёрных бобов Lao Gan Ma. Предварительное охлаждение отварного риса и поэтапная обжарка овощей с отводом к краю сковороды сохраняют зерно цельным при финальном подсушивании.",
+      "en": "Light, fluffy pan-fried rice with sautéed onion, dry-cooked grated carrot, fresh dill, and Lao Gan Ma fermented black bean sauce. Cooling the cooked rice beforehand and sequentially sautéing vegetables to the pan edge keeps grains whole during final drying."
+    }
+  },
+  {
     "slug": "basmati-rice-dry-roasted",
     "format": "html",
     "tag": {

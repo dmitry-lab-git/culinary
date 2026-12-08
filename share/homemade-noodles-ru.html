@@ -9,22 +9,25 @@
   <meta property="og:site_name" content="Dmitry Lab">
   <meta property="og:title" content="Домашняя лапша из пресного теста с естественной сушкой — Dmitry Lab">
   <meta property="og:description" content="Тонкая домашняя лапша на основе крутого пресного теста с сушкой на пергаменте и хранением в бумажной таре. Прикатывание сухой муки скалкой с обеих сторон пласта предотвращает слипание слоёв при складывании и нарезке.">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=2">
 </head>
 <body>
-  <header class="site-header" style="border-bottom: 1px solid #E2E8F0; padding: 16px 0; margin-bottom: 24px;">
-    <div class="container" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
-      <a href="../index.html?lang=ru" style="text-decoration: none; color: #1E293B; font-weight: 600; letter-spacing: 0.04em; border-left: 4px solid #0F766E; padding-left: 10px;">
-        DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary Systems</span>
-      </a>
-      <nav style="display: flex; gap: 8px; align-items: center;">
-        <a href="../index.html?lang=ru" class="btn">Каталог</a>
-        <a href="../post.html?slug=homemade-noodles&lang=ru" class="btn">← Интерактивная версия</a>
-      </nav>
+  <header class="share-header">
+    <div class="share-header-inner">
+      <div class="share-top-bar">
+        <a href="../index.html?lang=ru" class="share-brand">
+          DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary</span>
+        </a>
+        <nav class="share-nav">
+          <a href="../index.html?lang=ru" class="btn">Каталог</a>
+          <a href="../post.html?slug=homemade-noodles&lang=ru" class="btn">← Интерактивная версия</a>
+        </nav>
+      </div>
+      <div class="share-notice">Автономная версия документа — собрана для удобного обмена ссылкой и разбора с AI-ассистентом.</div>
     </div>
   </header>
 
-  <main class="container">
+  <main class="container" style="padding-top: 8px;">
     <header class="post-header">
       <div class="meta-row post-meta-bar">
         <span class="tag">Рецепт</span>
@@ -53,10 +56,10 @@
 <p>Вдавливание сухой муки в обе поверхности раскатанного листа создаёт разделительный слой, благодаря которому сложенный в несколько раз пласт прорезается одним проходом ножа без слипания полосок.</p>
 
 <h2 id="sec-ingredients">Ингредиенты и оснащение</h2>
-<ul class="clean-list">
-  <li><span class="hl"><a href="post.html?slug=basic-unleavened-dough">Базовое пресное тесто</a></span> — <span class="param">1 порция</span> (на основе 1 кг муки высшего сорта, 2 ст. л. соли «экстра» и 100–200 мл воды)</li>
-  <li><span class="hl">Мука пшеничная высшего сорта</span> — <span class="param">100–150 г</span> (для подпыла стола, прикатывания пласта и пересыпки нарезанной лапши)</li>
-  <li><span class="hl">Оснащение для разделки и сушки</span> — скалка, острый нож, разделочная доска, столовая ложка, пергаментная бумага и сухие бумажные пакеты для хранения</li>
+<ul class="ingredients-list">
+  <li onclick="this.classList.toggle('checked')"><span class="ing-main"><span class="ing-check" aria-hidden="true"></span><span class="ing-name-wrap"><span class="ing-name"><a href="post.html?slug=basic-unleavened-dough">Базовое пресное тесто</a></span> <span class="ing-note">(на основе 1 кг муки высшего сорта, 2 ст. л. соли «экстра» и 100–200 мл воды)</span></span></span><span class="ing-amount">1 порция</span></li>
+  <li onclick="this.classList.toggle('checked')"><span class="ing-main"><span class="ing-check" aria-hidden="true"></span><span class="ing-name-wrap"><span class="ing-name">Мука пшеничная высшего сорта</span> <span class="ing-note">(для подпыла стола, прикатывания пласта и пересыпки нарезанной лапши)</span></span></span><span class="ing-amount">100–150 г</span></li>
+  <li onclick="this.classList.toggle('checked')"><span class="ing-main"><span class="ing-check" aria-hidden="true"></span><span class="ing-name-wrap"><span class="ing-name">Оснащение для разделки и сушки</span></span></span><span class="ing-amount">скалка, острый нож, разделочная доска, столовая ложка, пергаментная бумага и сухие бумажные пакеты для хранения</span></li>
 </ul>
 
 <h2 id="sec-process">Технология приготовления</h2>
@@ -91,17 +94,12 @@
     <li style="margin-bottom: 0.5rem;"><strong>Сушка и сохранность продукта:</strong> продолжительность сушки (около 24 часов) и внешний вид высушенной лапши сами по себе не подтверждают достижение безопасного уровня остаточной влаги или активности воды. Фактическая скорость высыхания зависит от толщины нарезки, температуры и влажности в помещении.</li>
     <li style="margin-bottom: 0.5rem;"><strong>Лабораторная проверка и валидация:</strong> описанный способ приготовления и сушки не проходил лабораторной проверки или профессиональной технологической экспертизы.</li>
     <li style="margin-bottom: 0.5rem;"><strong>Условия хранения:</strong> ориентировочный срок хранения до 3 месяцев в бумажной таре в сухом прохладном месте отражает практические наблюдения и не является гарантированным сроком годности.</li>
-      <li style="margin-bottom: 0;"><strong>Подготовка текста и перевод:</strong> структурирование текста, редакционная обработка и перевод на английский язык выполнены в активном взаимодействии с генеративными языковыми моделями (LLM) под авторским контролем.</li>
+    <li style="margin-bottom: 0;"><strong>Подготовка текста и перевод:</strong> структурирование текста, редакционная обработка и перевод на английский язык выполнены в активном взаимодействии с генеративными языковыми моделями (LLM) под авторским контролем.</li>
   </ul>
 </div>
-
 <div class="doc-colophon">
-  <div class="doc-colophon-author">Мелихов Дмитрий</div>
-  <div class="doc-colophon-dates">
-    <span>Первая редакция (v1.0): <time datetime="2026-12-08">2026-12-08</time></span>
-  </div>
-</div>
-<div class="doc-colophon">
+  <p><strong>Автор:</strong> Мелихов Дмитрий</p>
+  <p><strong>Платформа:</strong> Dmitry Lab Culinary</p>
   <p><strong>Версия публикации:</strong> 1.0</p>
   <p><strong>Дата публикации:</strong> 08.12.2026</p>
 </div>

@@ -267,7 +267,7 @@ async function renderCatalog(lang) {
   grid.innerHTML = `<p class="mono">${ui.loading}</p>`;
 
   try {
-    const res = await fetch('content/index.json');
+    const res = await fetch('content/index.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const items = await res.json();
 
@@ -298,6 +298,74 @@ async function renderCatalog(lang) {
     }).join('');
   } catch (err) {
     grid.innerHTML = renderErrorBlock(ui.loadError, ui.retryBtn);
+  }
+}
+
+
+function formatIngredientsBlocks(rootEl) {
+  if (!rootEl) return;
+  const headings = Array.from(rootEl.querySelectorAll('h2'));
+  const ingHeading = headings.find((h) => {
+    const id = (h.id || '').toLowerCase();
+    const txt = (h.textContent || '').toLowerCase();
+    return id === 'sec-ingredients' || txt.includes('ингредиент') || txt.includes('ingredient');
+  });
+  if (!ingHeading) return;
+
+  let el = ingHeading.nextElementSibling;
+  while (el && el.tagName !== 'H2') {
+    if (el.tagName === 'UL') {
+      el.classList.remove('clean-list');
+      el.classList.add('ingredients-list');
+
+      Array.from(el.children).forEach((li) => {
+        if (li.tagName !== 'LI' || li.dataset.formatted === '1') return;
+        const rawHtml = li.innerHTML.trim();
+        const dashMatch = rawHtml.match(/^([\s\S]*?)\s+[—–-]\s+([\s\S]*)$/);
+
+        let nameHtml = rawHtml;
+        let amountHtml = '';
+        let noteHtml = '';
+
+        if (dashMatch) {
+          nameHtml = dashMatch[1].trim();
+          let rest = dashMatch[2].trim();
+
+          const paramMatch = rest.match(/^<span\s+class=["']param["']>([\s\S]*?)<\/span>\s*([\s\S]*)$/i);
+          if (paramMatch) {
+            amountHtml = paramMatch[1].trim();
+            noteHtml = paramMatch[2].trim();
+          } else {
+            const parenIdx = rest.indexOf('(');
+            if (parenIdx > 0) {
+              amountHtml = rest.slice(0, parenIdx).trim();
+              noteHtml = rest.slice(parenIdx).trim();
+            } else {
+              amountHtml = rest;
+            }
+          }
+        }
+
+        // Убираем лишнюю обёртку .hl внутри имени, чтобы стиль был единым
+        nameHtml = nameHtml.replace(/^<span\s+class=["']hl["']>([\s\S]*?)<\/span>$/i, '$1');
+        amountHtml = amountHtml.replace(/<span\s+class=["']param["']>([\s\S]*?)<\/span>/gi, '$1');
+
+        li.innerHTML = `
+          <span class="ing-main">
+            <span class="ing-check" aria-hidden="true"></span>
+            <span class="ing-name-wrap">
+              <span class="ing-name">${nameHtml}</span>${noteHtml ? ` <span class="ing-note">${noteHtml}</span>` : ''}
+            </span>
+          </span>
+          ${amountHtml ? `<span class="ing-amount">${amountHtml}</span>` : ''}
+        `;
+        li.dataset.formatted = '1';
+        li.addEventListener('click', () => {
+          li.classList.toggle('checked');
+        });
+      });
+    }
+    el = el.nextElementSibling;
   }
 }
 
@@ -336,7 +404,7 @@ async function renderPost(lang) {
     updateMetaDescription(summary);
 
     const ext = item.format === 'html' ? 'html' : 'md';
-    const contentRes = await fetch(`content/${lang}/${slug}.${ext}`);
+    const contentRes = await fetch(`content/${lang}/${slug}.${ext}?v=${encodeURIComponent(version || '1')}`, { cache: 'no-cache' });
     if (!contentRes.ok) throw new Error('HTTP ' + contentRes.status);
     const rawContent = await contentRes.text();
 
@@ -368,6 +436,8 @@ async function renderPost(lang) {
 
     const oldFloatBtn = document.getElementById('floating-share-btn');
     if (oldFloatBtn) oldFloatBtn.remove();
+
+    formatIngredientsBlocks(container.querySelector('.post-body'));
 
     const floatBtn = document.createElement('button');
     floatBtn.id = 'floating-share-btn';

@@ -9,22 +9,25 @@
   <meta property="og:site_name" content="Dmitry Lab">
   <meta property="og:title" content="Базовое пресное тесто для вареников и домашней лапши — Dmitry Lab">
   <meta property="og:description" content="Крутое пресное тесто из пшеничной муки высшего сорта, воды и соли для вареников с растительными начинками и домашней лапши. Постепенное увлажнение, выдержка в закрытом пакете без воздуха и двухэтапный замес позволяют раскатывать пласт до 0,5–1 мм без разрывов.">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=2">
 </head>
 <body>
-  <header class="site-header" style="border-bottom: 1px solid #E2E8F0; padding: 16px 0; margin-bottom: 24px;">
-    <div class="container" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
-      <a href="../index.html?lang=ru" style="text-decoration: none; color: #1E293B; font-weight: 600; letter-spacing: 0.04em; border-left: 4px solid #0F766E; padding-left: 10px;">
-        DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary Systems</span>
-      </a>
-      <nav style="display: flex; gap: 8px; align-items: center;">
-        <a href="../index.html?lang=ru" class="btn">Каталог</a>
-        <a href="../post.html?slug=basic-unleavened-dough&lang=ru" class="btn">← Интерактивная версия</a>
-      </nav>
+  <header class="share-header">
+    <div class="share-header-inner">
+      <div class="share-top-bar">
+        <a href="../index.html?lang=ru" class="share-brand">
+          DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary</span>
+        </a>
+        <nav class="share-nav">
+          <a href="../index.html?lang=ru" class="btn">Каталог</a>
+          <a href="../post.html?slug=basic-unleavened-dough&lang=ru" class="btn">← Интерактивная версия</a>
+        </nav>
+      </div>
+      <div class="share-notice">Автономная версия документа — собрана для удобного обмена ссылкой и разбора с AI-ассистентом.</div>
     </div>
   </header>
 
-  <main class="container">
+  <main class="container" style="padding-top: 8px;">
     <header class="post-header">
       <div class="meta-row post-meta-bar">
         <span class="tag">Рецепт</span>
@@ -53,10 +56,10 @@
 <p>Постепенное введение воды с промежуточной выдержкой в закрытом пакете без воздуха позволяет равномерно увлажнить частицы муки без перехода массы в вязкое, липкое состояние, а повторный замес после выдержки стабилизирует структуру перед разделкой.</p>
 
 <h2 id="sec-ingredients">Ингредиенты (на 1 кг муки)</h2>
-<ul class="clean-list">
-  <li><span class="hl">Мука пшеничная высшего сорта</span> — <span class="param">1 кг</span> (плюс дополнительный объём для подпыла)</li>
-  <li><span class="hl">Соль поваренная «экстра»</span> — <span class="param">2 ст. л.</span></li>
-  <li><span class="hl">Вода питьевая</span> — <span class="param">100–200 мл</span> (точный объём подбирают по фактической влагоёмкости муки)</li>
+<ul class="ingredients-list">
+  <li onclick="this.classList.toggle('checked')"><span class="ing-main"><span class="ing-check" aria-hidden="true"></span><span class="ing-name-wrap"><span class="ing-name">Мука пшеничная высшего сорта</span> <span class="ing-note">(плюс дополнительный объём для подпыла)</span></span></span><span class="ing-amount">1 кг</span></li>
+  <li onclick="this.classList.toggle('checked')"><span class="ing-main"><span class="ing-check" aria-hidden="true"></span><span class="ing-name-wrap"><span class="ing-name">Соль поваренная «экстра»</span></span></span><span class="ing-amount">2 ст. л.</span></li>
+  <li onclick="this.classList.toggle('checked')"><span class="ing-main"><span class="ing-check" aria-hidden="true"></span><span class="ing-name-wrap"><span class="ing-name">Вода питьевая</span> <span class="ing-note">(точный объём подбирают по фактической влагоёмкости муки)</span></span></span><span class="ing-amount">100–200 мл</span></li>
 </ul>
 
 <h2 id="sec-process">Технология приготовления</h2>
@@ -87,17 +90,12 @@
     <li style="margin-bottom: 0.5rem;"><strong>Информационная основа:</strong> рецептура составлена на основе практического опыта приготовления. Точное количество итераций, условия окружающей среды и инструментальные показатели не документировались.</li>
     <li style="margin-bottom: 0.5rem;"><strong>Лабораторная проверка и валидация:</strong> описанный способ приготовления не проходил лабораторной проверки или профессиональной технологической экспертизы.</li>
     <li style="margin-bottom: 0.5rem;"><strong>Условия хранения:</strong> тесто предназначено для разделки сразу после завершения второго замеса; условия длительного хранения сырого полуфабриката не устанавливались.</li>
-      <li style="margin-bottom: 0;"><strong>Подготовка текста и перевод:</strong> структурирование текста, редакционная обработка и перевод на английский язык выполнены в активном взаимодействии с генеративными языковыми моделями (LLM) под авторским контролем.</li>
+    <li style="margin-bottom: 0;"><strong>Подготовка текста и перевод:</strong> структурирование текста, редакционная обработка и перевод на английский язык выполнены в активном взаимодействии с генеративными языковыми моделями (LLM) под авторским контролем.</li>
   </ul>
 </div>
-
 <div class="doc-colophon">
-  <div class="doc-colophon-author">Мелихов Дмитрий</div>
-  <div class="doc-colophon-dates">
-    <span>Первая редакция (v1.0): <time datetime="2026-12-08">2026-12-08</time></span>
-  </div>
-</div>
-<div class="doc-colophon">
+  <p><strong>Автор:</strong> Мелихов Дмитрий</p>
+  <p><strong>Платформа:</strong> Dmitry Lab Culinary</p>
   <p><strong>Версия публикации:</strong> 1.0</p>
   <p><strong>Дата публикации:</strong> 08.12.2026</p>
 </div>

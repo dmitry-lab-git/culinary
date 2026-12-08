@@ -19,7 +19,14 @@
     "summary": {
       "ru": "Плотная халва без сахарного сиропа на основе обжаренных семян подсолнечника и арахиса. Перемалывание до выделения природного масла и связывание мёдом позволяют сформировать массу без добавок.",
       "en": "Dense halva made without sugar syrup from roasted sunflower seeds and peanuts. Grinding until natural oils release and binding with honey creates a sliceable texture without additives."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "ingredient-dates",
@@ -41,7 +48,14 @@
     "summary": {
       "ru": "Питательный плодовый сухофрукт, требующий внимательного отбора по текстуре, сроку годности и отсутствию признаков брожения. Предварительное отмачивание в прохладной воде в течение 2 часов и выдержка в крутом кипятке 1–2 минуты очищают поверхность и смягчают кожицу без разваривания мякоти.",
       "en": "Nutrient-dense dried fruit requiring careful selection for texture, freshness, and absence of fermentation notes. Preliminary soaking in cool water for 2 hours followed by a 1–2 minute boiling water steep cleans the surface and softens the skin without turning the flesh mushy."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "ingredient-whole-dried-persimmon",
@@ -63,7 +77,14 @@
     "summary": {
       "ru": "Цельный вяленый плод без терпкости за счёт полимеризации танинов при сушке. Быстрое ошпаривание кипятком (5–7 минут) сохраняет плотную жевательную структуру, а 12-часовое замачивание в холодной воде с финальным ошпариванием делает мякоть мягкой и сочной, как нуга.",
       "en": "Whole cured persimmon free of astringency due to tannin polymerization during drying. A quick 5–7 minute boiling water steep preserves a firm, chewy bite, while a 12-hour cold soak followed by scalding yields a soft, juicy, nougat-like texture."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "dried-fruit-compote",
@@ -85,7 +106,14 @@
     "summary": {
       "ru": "Густой, насыщенный, сладкий и питательный напиток из смеси сухофруктов с 20-минутной варкой и 12-часовым настаиванием под крышкой. Предварительное замачивание плодов в растворе пищевой соды с повторной промывкой удаляет поверхностные масла и восковой налёт, обеспечивая прозрачность отвара без плёнки.",
       "en": "Full-bodied, rich, sweet, and nourishing dried fruit drink prepared with a 20-minute simmer and a 12-hour covered steep. Pre-soaking the fruit in a baking soda solution followed by thorough rinsing removes surface oils and wax coatings, keeping the finished drink clear and free of surface film."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "rye-kvass-starter",
@@ -107,7 +135,14 @@
     "summary": {
       "ru": "Ржаной квас двойного цикла брожения на основе сухого квасного концентрата, сахара и дрожжей с добавлением сухарей, гвоздики или изюма. Предварительное суточное выведение закваски позволяет провести основной цикл брожения с меньшим количеством сахара и без дрожжевого привкуса.",
       "en": "Two-cycle fermented rye kvass made from dry kvass mix, sugar, and yeast with optional rye crusts, cloves, or raisins. Culturing an active starter over the first 24 hours allows fermenting the main batch with reduced sugar and a clean flavor profile."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "fried-rice-black-bean-sauce",
@@ -129,7 +164,14 @@
     "summary": {
       "ru": "Лёгкий рассыпчатый рис с обжаренным луком, сухой тёртой морковью, укропом и ферментированным соусом из чёрных бобов Lao Gan Ma. Предварительное охлаждение отварного риса и поэтапная обжарка овощей с отводом к краю сковороды сохраняют зерно цельным при финальном подсушивании.",
       "en": "Light, fluffy pan-fried rice with sautéed onion, dry-cooked grated carrot, fresh dill, and Lao Gan Ma fermented black bean sauce. Cooling the cooked rice beforehand and sequentially sautéing vegetables to the pan edge keeps grains whole during final drying."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "basmati-rice-dry-roasted",
@@ -151,7 +193,14 @@
     "summary": {
       "ru": "Рассыпчатый рис басмати, приготовленный методом сухой обжарки на толстостенной сковороде без масла и запаривания кипятком в пропорции 1:2. Предварительная двухчасовая просушка зерна на сите предотвращает прилипание при обжарке, а два режима нагрева позволяют получить плотную или мягкую текстуру.",
       "en": "Fluffy basmati rice prepared by oil-free dry-roasting in a heavy-bottomed skillet and steaming with boiling water at a 1:2 ratio. Air-drying the rinsed grains in a sieve for 2 hours prevents sticking during roasting, while two heat regimes yield either firm or soft texture."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "vegan-cabbage-pie",
@@ -173,7 +222,14 @@
     "summary": {
       "ru": "Черновая редакция заливного дрожжевого пирога на опаре с растительным и кунжутным маслом и отработанной начинкой из капусты, моркови и томатов. Предварительная сухая обжарка капусты удаляет лишнюю влагу и сохраняет плотную структуру мякиша при выпечке.",
       "en": "Draft edition of a leavened pourable batter pie made with sunflower and sesame oils and a tested spiced cabbage-carrot-tomato filling. Dry-roasting the shredded cabbage removes excess moisture so the baked crumb stays firm and intact."
-    }
+    },
+    "firstVersion": "v0.1",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "basic-unleavened-dough",
@@ -195,7 +251,14 @@
     "summary": {
       "ru": "Крутое пресное тесто из пшеничной муки высшего сорта, воды и соли для вареников с растительными начинками и домашней лапши. Постепенное увлажнение, выдержка в закрытом пакете без воздуха и двухэтапный замес позволяют раскатывать пласт до 0,5–1 мм без разрывов.",
       "en": "Stiff unleavened dough made from high-grade wheat flour, water, and salt for plant-filled dumplings and homemade noodles. Gradual hydration, air-sealed resting, and two-stage kneading allow rolling sheets down to 0.5–1 mm without tearing."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "homemade-noodles",
@@ -217,7 +280,14 @@
     "summary": {
       "ru": "Тонкая домашняя лапша на основе крутого пресного теста с сушкой на пергаменте и хранением в бумажной таре. Прикатывание сухой муки скалкой с обеих сторон пласта предотвращает слипание слоёв при складывании и нарезке.",
       "en": "Thin homemade noodles made from stiff unleavened dough, air-dried on parchment and stored in paper bags. Pressing dry flour into both sides of the rolled sheet prevents layers from sticking when folded and sliced."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "dandelion-leaf-pancakes",
@@ -239,7 +309,14 @@
     "summary": {
       "ru": "Слоёные жареные блины на бездрожжевом тесте с начинкой из ошпаренных листьев одуванчика, раздавленного чеснока и кунжутного масла. Винтообразное скручивание с выпуском воздуха и многократное складывание пласта формируют тонкие прослойки без разрывов при жарке.",
       "en": "Layered pan-fried unleavened flatbreads filled with scalded dandelion leaves, crushed garlic, and toasted sesame oil. Spiral twisting to expel trapped air and repeated folding form thin layers without tearing during cooking."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "rye-flour-cookies",
@@ -261,7 +338,14 @@
     "summary": {
       "ru": "Рассыпчатое печенье на смеси ржаной и пшеничной муки по базовой рецептуре VitaFood LTD. Заваривание растительного масла кипятком делает ржаное тесто эластичным даже без ягодной начинки.",
       "en": "Crisp cookies made from rye and wheat flour based on a VitaFood LTD package formula. Scalding vegetable oil with boiling water keeps the rye dough pliable even in a plain unfilled version."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "ingredient-coconut-oil",
@@ -283,7 +367,14 @@
     "summary": {
       "ru": "Разница между рафинированным и Virgin маслом, физика плавления при 24 °C и почему 1 ч. л. кокосового масла при тушении придает постным блюдам и соевым кусочкам мягкую, обволакивающую текстуру.",
       "en": "The difference between refined and Virgin grades, phase transition at 24 °C, and how 1 tsp of coconut oil gives lean plant proteins and braised dishes a rich, rounded texture."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "ingredient-tamarind",
@@ -305,7 +396,14 @@
     "summary": {
       "ru": "Сложный кисло-сладкий регулятор вкуса на основе винной кислоты и природных пектинов. Чем тамаринд лучше уксуса, как разводить прессованный брикет и где применять в соусах и тушении.",
       "en": "A complex sweet-and-sour flavor regulator driven by tartaric acid and natural pectins. Why tamarind outperforms vinegar, how to prep compressed pulp blocks, and where to use it in sauces and braises."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "ingredient-bamboo-leaves",
@@ -327,7 +425,14 @@
     "summary": {
       "ru": "Источник биодоступного кремния без кофеина и танинов. Варианты обработки сухих и вакуумных листьев (заваривание, томление и настаивание до 12 часов) для напитков, тушения и готовки на пару.",
       "en": "A caffeine- and tannin-free source of bioavailable silica. Processing options for dried and vacuum-packed leaves (quick steeping, simmering, and 12-hour extraction) for beverages, braising, and steaming."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "braised-soy-chunks-tomato-sesame",
@@ -349,7 +454,14 @@
     "summary": {
       "ru": "Плотные соевые кусочки, тушенные с пассерованной томатной пастой, овощами, кокосовым и кунжутным маслом. Промывка после 10-минутного замачивания убирает соевый привкус, а остывание в соусе делает текстуру упругой.",
       "en": "Chewy soy chunks braised with caramelized tomato paste, vegetables, coconut oil, and toasted sesame oil. Rinsing after a 10-minute soak removes the raw soy aftertaste, while cooling in the sauce firms up the texture."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "wakame-carrot-chuka-salad",
@@ -371,7 +483,14 @@
     "summary": {
       "ru": "Холодная закуска в японском стиле из водорослей вакаме (хияши вакаме) с хрустящей морковью, обжаренным кунжутом и кисло-сладкой заправкой. Важно не варить водоросли и сбалансировать заправку, чтобы убрать лишнюю резкость йода.",
       "en": "A Japanese-style cold appetizer of wakame seaweed (Hiyashi Wakame) with crisp fresh carrot, toasted sesame seeds, and a sweet-and-sour dressing. The key is to avoid boiling the seaweed and balance the dressing to soften its sharp iodine notes."
-    }
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-08",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary"
   },
   {
     "slug": "marinated-cucumbers",
@@ -389,7 +508,7 @@
     "version": "v1.1",
     "date": "2026-11-25",
     "author": {
-      "ru": "Дмитрий Мелихов",
+      "ru": "Мелихов Дмитрий",
       "en": "Dmitry Melikhov"
     },
     "sourceRecipe": {
@@ -419,10 +538,10 @@
     },
     "firstVersion": "v1.0",
     "firstDate": "2026-06-23",
-    "version": "v. 1.1",
+    "version": "v1.1",
     "date": "2026-11-24",
     "author": {
-      "ru": "Дмитрий Мелихов",
+      "ru": "Мелихов Дмитрий",
       "en": "Dmitry Melikhov"
     },
     "sourceRecipe": "",
@@ -452,7 +571,7 @@
     "version": "v1.1",
     "date": "2026-11-26",
     "author": {
-      "ru": "Дмитрий Мелихов",
+      "ru": "Мелихов Дмитрий",
       "en": "Dmitry Melikhov"
     },
     "sourceRecipe": {
@@ -480,12 +599,12 @@
       "ru": "Опубликовано",
       "en": "Published"
     },
-    "firstVersion": "v 1.0",
+    "firstVersion": "v1.0",
     "firstDate": "2026-06-06",
-    "version": "v 1.1",
+    "version": "v1.1",
     "date": "2026-11-25",
     "author": {
-      "ru": "Дмитрий Мелихов",
+      "ru": "Мелихов Дмитрий",
       "en": "Dmitry Melikhov"
     },
     "sourceRecipe": {

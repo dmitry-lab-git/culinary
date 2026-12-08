@@ -11,6 +11,7 @@ const UI = {
     copiedLabel: 'Ссылка скопирована',
     backLabel: '← Интерактивная версия',
     catalogLabel: 'Каталог',
+    shareNotice: 'Автономная версия документа — собрана для удобного обмена ссылкой и разбора с AI-ассистентом.',
     authorLabel: 'Автор',
     sourceRecipeLabel: 'Исходная рецептура',
     platformLabel: 'Платформа',
@@ -29,6 +30,7 @@ const UI = {
     copiedLabel: 'Link copied',
     backLabel: '← Interactive view',
     catalogLabel: 'Catalog',
+    shareNotice: 'Standalone document snapshot — compiled for easy link sharing and AI assistant review.',
     authorLabel: 'Author',
     sourceRecipeLabel: 'Original recipe',
     platformLabel: 'Platform',
@@ -111,6 +113,65 @@ function insertAiAccordionBeforeFirstHeading(html, accordionHtml) {
   return `${accordionHtml}\n\n${html}`;
 }
 
+
+function stripManualColophon(html) {
+  return html.replace(/<div\s+class=["']doc-colophon["'][\s\S]*?<\/div>\s*$/i, '').trim();
+}
+
+function transformIngredientsHtml(html) {
+  const h2Regex = /<h2\b[^>]*>([\s\S]*?)<\/h2>/gi;
+  let match, ingStart = -1, nextH2Start = html.length;
+  while ((match = h2Regex.exec(html)) !== null) {
+    const txt = match[1].replace(/<[^>]+>/g, '').toLowerCase();
+    if (ingStart === -1) {
+      if (/id=["']sec-ingredients["']/i.test(match[0]) || txt.includes('ингредиент') || txt.includes('ingredient')) {
+        ingStart = match.index + match[0].length;
+      }
+    } else {
+      nextH2Start = match.index;
+      break;
+    }
+  }
+  if (ingStart === -1) return html;
+
+  const before = html.slice(0, ingStart);
+  let section = html.slice(ingStart, nextH2Start);
+  const after = html.slice(nextH2Start);
+
+  section = section.replace(/<ul\b([^>]*)>([\s\S]*?)<\/ul>/gi, (_, attrs, ulInner) => {
+    let newAttrs = /class=/i.test(attrs)
+      ? attrs.replace(/class=["'][^"']*["']/i, 'class="ingredients-list"')
+      : attrs + ' class="ingredients-list"';
+
+    const items = ulInner.replace(/<li\b[^>]*>([\s\S]*?)<\/li>/gi, (__, liInner) => {
+      const raw = liInner.trim();
+      const m = raw.match(/^([\s\S]*?)\s+[—–-]\s+([\s\S]*)$/);
+      let name = raw, amt = '', note = '';
+      if (m) {
+        name = m[1].trim();
+        const rest = m[2].trim();
+        const pm = rest.match(/^<span\s+class=["']param["']>([\s\S]*?)<\/span>\s*([\s\S]*)$/i);
+        if (pm) {
+          amt = pm[1].trim();
+          note = pm[2].trim();
+        } else {
+          const pIdx = rest.indexOf('(');
+          amt = pIdx > 0 ? rest.slice(0, pIdx).trim() : rest;
+          note = pIdx > 0 ? rest.slice(pIdx).trim() : '';
+        }
+      }
+      name = name.replace(/^<span\s+class=["']hl["']>([\s\S]*?)<\/span>$/i, '$1');
+      amt = amt.replace(/<span\s+class=["']param["']>([\s\S]*?)<\/span>/gi, '$1');
+      const noteSpan = note ? ' <span class="ing-note">' + note + '</span>' : '';
+      const amtSpan = amt ? '<span class="ing-amount">' + amt + '</span>' : '';
+      return '<li onclick="this.classList.toggle(\'checked\')"><span class="ing-main"><span class="ing-check" aria-hidden="true"></span><span class="ing-name-wrap"><span class="ing-name">' + name + '</span>' + noteSpan + '</span></span>' + amtSpan + '</li>';
+    });
+    return '<ul' + newAttrs + '>' + items + '</ul>';
+  });
+
+  return before + section + after;
+}
+
 function renderColophon(item, ui, lang) {
   const author = getField(item.author, lang);
   const sourceRecipe = getField(item.sourceRecipe, lang);
@@ -151,7 +212,7 @@ for (const item of indexData) {
 
     const ui = UI[lang];
     const rawBodyHtml = fs.readFileSync(contentPath, 'utf8').trimEnd();
-    const cleanedBodyHtml = stripManualAiAccordion(rawBodyHtml);
+    const cleanedBodyHtml = transformIngredientsHtml(stripManualAiAccordion(stripManualColophon(rawBodyHtml)));
     const bodyHtml = insertAiAccordionBeforeFirstHeading(cleanedBodyHtml, renderAiAccordion(ui));
     const colophonHtml = renderColophon(item, ui, lang);
     const title = getField(item.title, lang);
@@ -173,22 +234,25 @@ for (const item of indexData) {
   <meta property="og:site_name" content="Dmitry Lab">
   <meta property="og:title" content="${escapeAttr(title)} — Dmitry Lab">
   <meta property="og:description" content="${escapeAttr(summary)}">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=2">
 </head>
 <body>
-  <header class="site-header" style="border-bottom: 1px solid #E2E8F0; padding: 16px 0; margin-bottom: 24px;">
-    <div class="container" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
-      <a href="../index.html?lang=${lang}" style="text-decoration: none; color: #1E293B; font-weight: 600; letter-spacing: 0.04em; border-left: 4px solid #0F766E; padding-left: 10px;">
-        DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary Systems</span>
-      </a>
-      <nav style="display: flex; gap: 8px; align-items: center;">
-        <a href="../index.html?lang=${lang}" class="btn">${escapeHtml(ui.catalogLabel)}</a>
-        <a href="../post.html?slug=${encodeURIComponent(item.slug)}&lang=${lang}" class="btn">${escapeHtml(ui.backLabel)}</a>
-      </nav>
+  <header class="share-header">
+    <div class="share-header-inner">
+      <div class="share-top-bar">
+        <a href="../index.html?lang=${lang}" class="share-brand">
+          DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary</span>
+        </a>
+        <nav class="share-nav">
+          <a href="../index.html?lang=${lang}" class="btn">${escapeHtml(ui.catalogLabel)}</a>
+          <a href="../post.html?slug=${encodeURIComponent(item.slug)}&lang=${lang}" class="btn">${escapeHtml(ui.backLabel)}</a>
+        </nav>
+      </div>
+      <div class="share-notice">${escapeHtml(ui.shareNotice)}</div>
     </div>
   </header>
 
-  <main class="container">
+  <main class="container" style="padding-top: 8px;">
     <header class="post-header">
       <div class="meta-row post-meta-bar">
         ${tag ? `<span class="tag">${escapeAttr(tag)}</span>` : ''}

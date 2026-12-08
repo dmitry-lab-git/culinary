@@ -19,13 +19,14 @@
 - **Тональность и фокус:** спокойный, практический, инженерно-кулинарный тон без лишней «воды», эмоциональных эпитетов и вступлений. Объясняем физику и химию процесса простыми словами (почему продукт ведет себя именно так и как управлять текстурой и вкусом).
 - **Точность понятий:** никаких подмен в заголовках и тексте (если это соевые кусочки — называем их соевыми кусочками; если у блюда есть оригинальное название вроде `冷やしわかめ` — указываем его в заголовке, а транскрипцию кириллицей — в описании).
 - **Обязательная архитектура разделов:**
-  1. `<h2 id="sec-intro">Концепция и баланс вкуса / работа с текстурой</h2>` — 1–2 емких абзаца о сути блюда, ключевом технологическом приеме и профиле вкуса.
-  2. `<h2 id="sec-ingredients">Ингредиенты (на N порций)</h2>` — список `<ul class="clean-list">`, где название продукта выделено `<span class="hl">`, а граммовки, объемы и пропорции — `<span class="param">`.
-  3. `<h2 id="sec-process">Технология приготовления</h2>` — 3–4 логических этапа с подзаголовками `<h3>1. ...</h3>`, короткими абзацами и выделением таймингов/температур через `<span class="param">`.
+  1. `<h2 id="sec-intro">Концепция и баланс вкуса / работа с текстурой</h2>` — 1–2 емких абзаца о сути блюда, ключевом технологическом приеме и профиле вкуса. Ссылки на первоисточники рецептуры сюда не выносятся.
+  2. `<h2 id="sec-ingredients">Ингредиенты (на N порций)</h2>` — список `<ul class="clean-list">` в строгом формате `<li><span class="hl">Название</span> — <span class="param">количество</span> (уточнение)</li>`. При рендере `app.js` и `build-share.mjs` автоматически преобразуют этот список в единую двухколоночную карточку с интерактивными чекбоксами и выровненной плашкой граммовки справа.
+  3. `<h2 id="sec-process">Технология приготовления</h2>` — 3–4 логических этапа с подзаголовками `<h3>1. ...</h3>`, короткими абзацами в спокойной повествовательной форме без повелительного наклонения (в RU — глаголы 3-го лица множественного числа: *«ошпаривают»*, *«раскатывают»*; в EN — пассивный залог: *«is sifted»*, *«are roasted»*) и выделением таймингов/температур через `<span class="param">`.
   4. **Выноски по делу (1–2 на статью):**
-     - `<div class="callout-caution">` — критические ошибки, которых нужно избежать (например, не варить вакаме, не перегревать кунжутное масло).
-     - `<div class="callout-signal">` — ключевые технологические приемы, дающие результат (порядок ввода масла, роль остывания в соусе).
-  5. `<div class="doc-colophon">` — блок авторства и даты редакции в самом низу.
+     - `<div class="callout-caution">` — критические ошибки, которых нужно избежать.
+     - `<div class="callout-signal">` — ключевые технологические приемы, дающие результат.
+  5. `<h2 id="sec-editorial">Редакционные сведения и ограничения</h2>` — обязательный блок в единой визуальной обёртке `<div class="callout-caution">` со списком `<ul>`, где названия пунктов выделены `<strong>`. Здесь указываются информационная основа (автор первоисточника без титулов), отсутствие лабораторной валидации, условия хранения и обязательный финальный пункт об участии генеративных языковых моделей (LLM).
+  6. `<div class="doc-colophon">` — блок авторства и даты редакции в самом низу (автоматически дополняется из `content/index.json`).
 - **Карточка в `index.json` (`summary`):** 2 коротких описательных предложения без канцелярита и слов-паразитов («разбираем», «узнаем»). Первое — о составе и результате, второе — о главном технологическом нюансе.
 
 ---
@@ -48,8 +49,15 @@
     "ru": "Опубликовано",
     "en": "Published"
   },
+  "firstVersion": "v1.0",
+  "firstDate": "2026-12-08",
   "version": "v1.0",
   "date": "2026-12-08",
+  "author": {
+    "ru": "Мелихов Дмитрий",
+    "en": "Dmitry Melikhov"
+  },
+  "platform": "Dmitry Lab Culinary",
   "title": {
     "ru": "Заголовок на русском",
     "en": "Title in English"
@@ -458,25 +466,16 @@ LLM должна сохранять единый смысл предупрежд
 
 Главный принцип Dmitry Lab Culinary: практический опыт должен быть честно обозначен как практический опыт, технологические рекомендации должны иметь понятную основу, а безопасность продукта не должна заявляться без достаточных подтверждений.
 
-- **Обязательная архитектура разделов:**
-  1. `<h2 id="sec-intro">Концепция и баланс вкуса / работа с текстурой</h2>` — 1–2 емких абзаца о сути блюда, ключевом технологическом приеме и профиле вкуса. Ссылки на первоисточники рецептуры сюда не выносятся.
-  2. `<h2 id="sec-ingredients">Ингредиенты (на N порций)</h2>` — список `<ul class="clean-list">`, где название продукта выделено `<span class="hl">`, а граммовки, объемы и пропорции — `<span class="param">`.
-  3. `<h2 id="sec-process">Технология приготовления</h2>` — 3–4 логических этапа с подзаголовками `<h3>1. ...</h3>`, короткими абзацами в повествовательной форме (глаголы 3-го лица множественного числа: *«ошпаривают»*, *«раскатывают»*, *«подают»* — без директивных обращений на «вы») и выделением таймингов/температур через `<span class="param">`.
-  4. **Выноски по делу (1–2 на статью):**
-     - `<div class="callout-caution">` — критические ошибки, которых нужно избежать.
-     - `<div class="callout-signal">` — ключевые технологические приемы, дающие результат.
-  5. `<h2 id="sec-editorial">Редакционные сведения и ограничения</h2>` — обязательный блок в единой визуальной обёртке `<div class="callout-caution">` со списком `<ul>`, где названия пунктов выделены `<strong>`. Именно здесь указывается происхождение рецепта (автор первоисточника без титулов) и характер практических модификаций.
-  6. `<div class="doc-colophon">` — блок авторства и даты редакции в самом низу.
-
 ### Шаблон блока «Редакционные сведения и ограничения» (Единый стиль)
 
 ```html
 <h2 id="sec-editorial">Редакционные сведения и ограничения</h2>
 <div class="callout-caution">
-  <ul>
-    <li><strong>Информационная основа:</strong> рецептура составлена по мотивам рецепта [Имя Автора] и дополнена технологическими уточнениями из практики приготовления. Точное количество итераций, условия каждого испытания и инструментальные показатели не документировались.</li>
-    <li><strong>Лабораторная проверка и валидация:</strong> описанный способ приготовления не проходил лабораторной проверки или профессиональной технологической экспертизы. Публикация документирует применённый метод и не является подтверждением его пригодности для любых условий применения и хранения.</li>
-    <li><strong>Условия хранения:</strong> [описание условий хранения или указание, что блюдо предназначено для употребления сразу после приготовления].</li>
+  <ul style="margin: 0; padding-left: 1.25rem;">
+    <li style="margin-bottom: 0.5rem;"><strong>Информационная основа:</strong> рецептура составлена по мотивам рецепта [Имя Автора] и дополнена технологическими уточнениями из практики приготовления. Точное количество итераций, условия каждого испытания и инструментальные показатели не документировались.</li>
+    <li style="margin-bottom: 0.5rem;"><strong>Лабораторная проверка и валидация:</strong> описанный способ приготовления не проходил лабораторной проверки или профессиональной технологической экспертизы. Публикация документирует применённый метод и не является подтверждением его пригодности для любых условий применения и хранения.</li>
+    <li style="margin-bottom: 0.5rem;"><strong>Условия хранения:</strong> [описание условий хранения или указание, что блюдо предназначено для употребления сразу после приготовления].</li>
+    <li style="margin-bottom: 0;"><strong>Подготовка текста и перевод:</strong> структурирование текста, редакционная обработка и перевод на английский язык выполнены в активном взаимодействии с генеративными языковыми моделями (LLM) под авторским контролем.</li>
   </ul>
 </div>
 ```
@@ -486,10 +485,11 @@ LLM должна сохранять единый смысл предупрежд
 ```html
 <h2 id="sec-editorial">Editorial Notes &amp; Limitations</h2>
 <div class="callout-caution">
-  <ul>
-    <li><strong>Information Basis:</strong> This formula is adapted from a recipe by [Author Name] and supplemented with practical culinary adjustments. Exact iteration counts, test conditions, and instrumental measurements were not documented.</li>
-    <li><strong>Laboratory Verification &amp; Validation:</strong> The described preparation method has not undergone independent laboratory testing or professional technological validation. This publication documents the method applied and does not confirm suitability for all storage or usage conditions.</li>
-    <li><strong>Storage Conditions:</strong> [Storage conditions or statement that the dish is intended for immediate consumption].</li>
+  <ul style="margin: 0; padding-left: 1.25rem;">
+    <li style="margin-bottom: 0.5rem;"><strong>Information Basis:</strong> This formula is adapted from a recipe by [Author Name] and supplemented with practical culinary adjustments. Exact iteration counts, test conditions, and instrumental measurements were not documented.</li>
+    <li style="margin-bottom: 0.5rem;"><strong>Laboratory Verification &amp; Validation:</strong> The described preparation method has not undergone independent laboratory testing or professional technological validation. This publication documents the method applied and does not confirm suitability for all storage or usage conditions.</li>
+    <li style="margin-bottom: 0.5rem;"><strong>Storage Conditions:</strong> [Storage conditions or statement that the dish is intended for immediate consumption].</li>
+    <li style="margin-bottom: 0;"><strong>Text Preparation &amp; Translation:</strong> text structuring, editorial refinement, and English translation were produced in active collaboration with generative large language models (LLMs) under author supervision.</li>
   </ul>
 </div>
 ```

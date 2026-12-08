@@ -1,5 +1,27 @@
 [
   {
+    "slug": "sunflower-peanut-honey-halva",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Домашняя халва из семечек подсолнечника и арахиса с мёдом",
+      "en": "Homemade Sunflower Seed & Peanut Halva with Honey"
+    },
+    "summary": {
+      "ru": "Плотная халва без сахарного сиропа на основе обжаренных семян подсолнечника и арахиса. Перемалывание до выделения природного масла и связывание мёдом позволяют сформировать массу без добавок.",
+      "en": "Dense halva made without sugar syrup from roasted sunflower seeds and peanuts. Grinding until natural oils release and binding with honey creates a sliceable texture without additives."
+    }
+  },
+  {
     "slug": "ingredient-dates",
     "format": "html",
     "tag": {
@@ -217,28 +239,6 @@
     "summary": {
       "ru": "Слоёные жареные блины на бездрожжевом тесте с начинкой из ошпаренных листьев одуванчика, раздавленного чеснока и кунжутного масла. Винтообразное скручивание с выпуском воздуха и многократное складывание пласта формируют тонкие прослойки без разрывов при жарке.",
       "en": "Layered pan-fried unleavened flatbreads filled with scalded dandelion leaves, crushed garlic, and toasted sesame oil. Spiral twisting to expel trapped air and repeated folding form thin layers without tearing during cooking."
-    }
-  },
-  {
-    "slug": "sunflower-peanut-honey-halva",
-    "format": "html",
-    "tag": {
-      "ru": "Рецепт",
-      "en": "Recipe"
-    },
-    "status": {
-      "ru": "Опубликовано",
-      "en": "Published"
-    },
-    "version": "v1.0",
-    "date": "2026-12-08",
-    "title": {
-      "ru": "Домашняя халва из семечек подсолнечника и арахиса с мёдом",
-      "en": "Homemade Sunflower Seed & Peanut Halva with Honey"
-    },
-    "summary": {
-      "ru": "Плотная халва без сахарного сиропа на основе обжаренных семян подсолнечника и арахиса. Перемалывание до выделения природного масла и связывание мёдом позволяют сформировать массу без добавок.",
-      "en": "Dense halva made without sugar syrup from roasted sunflower seeds and peanuts. Grinding until natural oils release and binding with honey creates a sliceable texture without additives."
     }
   },
   {

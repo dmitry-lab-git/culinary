@@ -969,16 +969,12 @@ ul.ingredients-list li.checked .ing-amount {
 
 /* Share Page Compact Header & Context Banner */
 .share-header {
+  padding-bottom: 16px;
+  margin-bottom: 24px;
   border-bottom: 1px solid var(--subtle-border);
-  background-color: var(--cool-light-gray);
-  padding: 12px 0;
-  margin-bottom: 20px;
 }
 
 .share-header-inner {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1012,7 +1008,7 @@ ul.ingredients-list li.checked .ing-amount {
   min-height: 30px;
   padding: 4px 10px;
   font-size: 12.5px;
-  background-color: var(--white);
+  background-color: var(--cool-light-gray);
 }
 
 .share-notice {

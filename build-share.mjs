@@ -234,26 +234,27 @@ for (const item of indexData) {
   <meta property="og:site_name" content="Dmitry Lab">
   <meta property="og:title" content="${escapeAttr(title)} — Dmitry Lab">
   <meta property="og:description" content="${escapeAttr(summary)}">
-  <link rel="stylesheet" href="../assets/css/style.css?v=3">
+  <link rel="stylesheet" href="../assets/css/style.css?v=5">
 </head>
 <body>
-  <header class="share-header">
-    <div class="share-header-inner">
-      <div class="share-top-bar">
-        <a href="../index.html?lang=${lang}" class="share-brand">
-          DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary</span>
-        </a>
-        <nav class="share-nav">
-          <a href="../index.html?lang=${lang}" class="btn">${escapeHtml(ui.catalogLabel)}</a>
-          <a href="../post.html?slug=${encodeURIComponent(item.slug)}&lang=${lang}" class="btn">${escapeHtml(ui.backLabel)}</a>
-        </nav>
+  <div class="container">
+    <header class="share-header">
+      <div class="share-header-inner">
+        <div class="share-top-bar">
+          <a href="../index.html?lang=${lang}" class="share-brand">
+            DMITRY LAB <span style="color: #475569; font-weight: 400;">· Culinary</span>
+          </a>
+          <nav class="share-nav">
+            <a href="../index.html?lang=${lang}" class="btn">${escapeHtml(ui.catalogLabel)}</a>
+            <a href="../post.html?slug=${encodeURIComponent(item.slug)}&lang=${lang}" class="btn">${escapeHtml(ui.backLabel)}</a>
+          </nav>
+        </div>
+        <div class="share-notice">${escapeHtml(ui.shareNotice)}</div>
       </div>
-      <div class="share-notice">${escapeHtml(ui.shareNotice)}</div>
-    </div>
-  </header>
+    </header>
 
-  <main class="container" style="padding-top: 8px;">
-    <header class="post-header">
+    <main>
+      <header class="post-header">
       <div class="meta-row post-meta-bar">
         ${tag ? `<span class="tag">${escapeAttr(tag)}</span>` : ''}
         ${status ? `<span class="status">${escapeAttr(status)}</span>` : ''}
@@ -270,14 +271,18 @@ for (const item of indexData) {
     <article class="post-body">
 ${bodyHtml}${colophonHtml}
     </article>
-  </main>
+      </main>
 
-  <footer style="border-top: 1px solid #E2E8F0; margin-top: 48px; padding: 20px 0; color: #475569; font-size: 13px;">
-    <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
-      <span><strong style="color: #0F766E;">DMITRY LAB</strong> — Craft. Construction. Result.</span>
-      <span><a href="../terms.html?lang=${lang}" style="color: #0F766E; text-decoration: none; font-weight: 500;">${lang === 'en' ? 'Terms of Use' : 'Условия использования'}</a> · <span class="mono">${escapeAttr(rawVersion)} · ${escapeAttr(date)}</span></span>
-    </div>
-  </footer>
+    <footer class="doc-footer">
+      <div class="footer-brand">
+        <span><strong style="color: #0F766E;">DMITRY LAB</strong> — Craft. Construction. Result.</span>
+      </div>
+      <div>
+        <a href="../terms.html?lang=${lang}" style="color: #0F766E; text-decoration: none; font-weight: 500; margin-right: 12px;">${lang === 'en' ? 'Terms of Use' : 'Условия использования'}</a>
+        <span class="mono">${escapeAttr(rawVersion)} · ${escapeAttr(date)}</span>
+      </div>
+    </footer>
+  </div>
 
   <button type="button" id="floating-share-btn" class="floating-share-btn" onclick="copyCurrentUrl(this)">
     ${SHARE_ICON}

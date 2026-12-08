@@ -427,7 +427,7 @@ async function renderPost(lang) {
         </div>
         <h1>${title}</h1>
       </header>
-      <article class="post-body">${bodyHtml}${colophonHtml}</article>
+      <div class="article-terms-bar"><span class="article-terms-text">${lang === 'en' ? 'Materials are provided for informational purposes only. Review usage boundaries before applying any formula.' : 'Материалы носят информационно-ознакомительный характер. Перед применением рецептуры ознакомьтесь с ограничениями.'}</span><a href="terms.html?lang=${lang}" class="article-terms-btn">${lang === 'en' ? 'Terms of Use →' : 'Условия использования →'}</a></div><article class="post-body">${bodyHtml}${colophonHtml}</article>
     `;
 
     // === ПЛАВАЮЩАЯ КНОПКА В СТИЛЕ DMITRY LAB ===
@@ -455,6 +455,11 @@ async function renderPost(lang) {
 function renderPage() {
   const lang = getLang();
   updateLangButtons(lang);
+  const termsLink = document.getElementById('footer-terms-link');
+  if (termsLink) {
+    termsLink.href = 'terms.html?lang=' + lang;
+    termsLink.textContent = lang === 'en' ? 'Terms of Use' : 'Условия использования';
+  }
   renderCatalog(lang);
   renderPost(lang);
 }

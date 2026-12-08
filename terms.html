@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0F766E">
+  <title>Dmitry Lab — Protocol</title>
+  <meta name="description" content="Протокол и материал кулинарного журнала Dmitry Lab.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/dl-mark-primary.svg">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
+</head>
+<body>
+  <div class="container">
+    <header class="doc-header">
+      <a class="brand-link" href="index.html" aria-label="Dmitry Lab — Главная">
+        <img src="assets/brand/dmitry-lab-wordmark.svg" alt="DMITRY LAB" width="244" height="42">
+      </a>
+      <nav class="lang-switch" aria-label="Выбор языка / Language selector">
+        <button type="button" class="btn" data-lang="ru" aria-pressed="false" onclick="setLang('ru')">RU</button>
+        <button type="button" class="btn" data-lang="en" aria-pressed="false" onclick="setLang('en')">EN</button>
+      </nav>
+    </header>
+
+    <main id="post-container" class="post-container" aria-live="polite"></main>
+
+    <footer class="doc-footer">
+      <div class="footer-brand">
+        <img src="assets/brand/dl-mark-primary.svg" alt="DL Mark" width="28" height="28">
+        <span><strong>DMITRY LAB</strong> — Craft. Construction. Result.</span>
+      </div>
+      <div class="mono">Standard v1.2 · Culinary Systems</div>
+      <div style="width: 100%; margin-top: 8px; padding-top: 10px; border-top: 1px dashed var(--subtle-border); display: flex; gap: 16px; flex-wrap: wrap; font-size: 12.5px;">
+      <a href="terms.html" id="footer-terms-link" style="color: var(--emerald-teal); text-decoration: none; font-weight: 500;">Условия использования / Terms of Use</a>
+    </div>
+  </footer>
+  </div>
+
+  <script src="assets/js/terms.js?v=1"></script>
+</body>
+</html>

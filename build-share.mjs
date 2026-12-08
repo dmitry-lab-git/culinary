@@ -234,7 +234,7 @@ for (const item of indexData) {
   <meta property="og:site_name" content="Dmitry Lab">
   <meta property="og:title" content="${escapeAttr(title)} — Dmitry Lab">
   <meta property="og:description" content="${escapeAttr(summary)}">
-  <link rel="stylesheet" href="../assets/css/style.css?v=2">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3">
 </head>
 <body>
   <header class="share-header">
@@ -262,6 +262,11 @@ for (const item of indexData) {
       <h1>${title}</h1>
     </header>
 
+    <div class="article-terms-bar">
+      <span class="article-terms-text">${lang === 'en' ? 'Materials are provided for informational purposes only. Review usage boundaries before applying any formula.' : 'Материалы носят информационно-ознакомительный характер. Перед применением рецептуры ознакомьтесь с ограничениями.'}</span>
+      <a href="../terms.html?lang=${lang}" class="article-terms-btn">${lang === 'en' ? 'Terms of Use →' : 'Условия использования →'}</a>
+    </div>
+
     <article class="post-body">
 ${bodyHtml}${colophonHtml}
     </article>
@@ -270,7 +275,7 @@ ${bodyHtml}${colophonHtml}
   <footer style="border-top: 1px solid #E2E8F0; margin-top: 48px; padding: 20px 0; color: #475569; font-size: 13px;">
     <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
       <span><strong style="color: #0F766E;">DMITRY LAB</strong> — Craft. Construction. Result.</span>
-      <span class="mono">${escapeAttr(rawVersion)} · ${escapeAttr(date)}</span>
+      <span><a href="../terms.html?lang=${lang}" style="color: #0F766E; text-decoration: none; font-weight: 500;">${lang === 'en' ? 'Terms of Use' : 'Условия использования'}</a> · <span class="mono">${escapeAttr(rawVersion)} · ${escapeAttr(date)}</span></span>
     </div>
   </footer>
 

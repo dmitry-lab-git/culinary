@@ -1,5 +1,49 @@
 [
   {
+    "slug": "basmati-rice-dry-roasted",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Базовый рис басмати с сухой обжаркой без масла",
+      "en": "Basic Dry-Roasted Oil-Free Basmati Rice"
+    },
+    "summary": {
+      "ru": "Рассыпчатый рис басмати, приготовленный методом сухой обжарки на толстостенной сковороде без масла и запаривания кипятком в пропорции 1:2. Предварительная двухчасовая просушка зерна на сите предотвращает прилипание при обжарке, а два режима нагрева позволяют получить плотную или мягкую текстуру.",
+      "en": "Fluffy basmati rice prepared by oil-free dry-roasting in a heavy-bottomed skillet and steaming with boiling water at a 1:2 ratio. Air-drying the rinsed grains in a sieve for 2 hours prevents sticking during roasting, while two heat regimes yield either firm or soft texture."
+    }
+  },
+  {
+    "slug": "vegan-cabbage-pie",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Черновик",
+      "en": "Draft"
+    },
+    "version": "v0.1",
+    "date": "2026-12-08",
+    "title": {
+      "ru": "Заливной дрожжевой пирог с тушёной капустой, морковью и специями",
+      "en": "Leavened Pourable Batter Pie with Braised Cabbage, Carrots & Spices"
+    },
+    "summary": {
+      "ru": "Черновая редакция заливного дрожжевого пирога на опаре с растительным и кунжутным маслом и отработанной начинкой из капусты, моркови и томатов. Предварительная сухая обжарка капусты удаляет лишнюю влагу и сохраняет плотную структуру мякиша при выпечке.",
+      "en": "Draft edition of a leavened pourable batter pie made with sunflower and sesame oils and a tested spiced cabbage-carrot-tomato filling. Dry-roasting the shredded cabbage removes excess moisture so the baked crumb stays firm and intact."
+    }
+  },
+  {
     "slug": "basic-unleavened-dough",
     "format": "html",
     "tag": {

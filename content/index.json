@@ -1,5 +1,34 @@
 [
   {
+    "slug": "simple-potato-draniki",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-10",
+    "version": "v1.0",
+    "date": "2026-12-10",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary",
+    "title": {
+      "ru": "Простые картофельные драники",
+      "en": "Simple Potato Draniki"
+    },
+    "summary": {
+      "ru": "Простые картофельные драники из тёртого картофеля, репчатого лука, пшеничной муки и соли без отжима массы. Клейстеризация собственного крахмального сока и жарка под крышкой обеспечивают плотную форму и полное пропекание внутри.",
+      "en": "Simple potato draniki made from grated potatoes, yellow onion, wheat flour, and salt without draining the pulp. Gelatinization of native starch juice and covered pan-frying ensure cohesive structure and a thoroughly cooked interior."
+    }
+  },
+  {
     "slug": "wood-ear-tremella-prep",
     "format": "html",
     "tag": {

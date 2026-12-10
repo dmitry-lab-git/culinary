@@ -1,5 +1,34 @@
 [
   {
+    "slug": "wood-ear-tremella-salad",
+    "format": "html",
+    "tag": {
+      "ru": "Рецепт",
+      "en": "Recipe"
+    },
+    "status": {
+      "ru": "Опубликовано",
+      "en": "Published"
+    },
+    "firstVersion": "v1.0",
+    "firstDate": "2026-12-10",
+    "version": "v1.0",
+    "date": "2026-12-10",
+    "author": {
+      "ru": "Мелихов Дмитрий",
+      "en": "Dmitry Melikhov"
+    },
+    "platform": "Dmitry Lab Culinary",
+    "title": {
+      "ru": "Салат из древесных грибов муэр и тремелла",
+      "en": "Wood Ear and Tremella Mushroom Salad"
+    },
+    "summary": {
+      "ru": "Холодная закуска из чёрного муэра и белой тремеллы со свежими овощами и пряной заправкой на прогретом масле. Раздельное замачивание и бланширование сохраняют хруст и предотвращают окрашивание белых грибов.",
+      "en": "A cold appetizer combining black wood ear and white tremella mushrooms with crisp julienned vegetables and a hot-oil aromatic dressing. Separate soaking and blanching preserve crunch and prevent pigment transfer."
+    }
+  },
+  {
     "slug": "wood-ear-tremella-mushroom-salad",
     "format": "html",
     "tag": {

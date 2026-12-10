@@ -108,6 +108,8 @@ for item in items:
             if not img_src.startswith(("http://", "https://", "data:")):
                 if not (ROOT / img_src).exists():
                     err(f"'{slug}' ({lang}): не найден файл изображения '{img_src}'")
+                elif not img_src.startswith(f"assets/images/{slug}/"):
+                    warn(f"'{slug}' ({lang}): изображение '{img_src}' не в папке assets/images/{slug}/")
 
         if lang == "en" and re.search(r'[а-яА-ЯёЁ]', html):
             warn(f"'{slug}' (en): обнаружены кириллические символы в английском тексте")
